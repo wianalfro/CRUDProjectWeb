@@ -1,0 +1,19 @@
+body{
+    margin:0;
+    padding:0;
+    background:#000;
+}
+p{
+    margin: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-image: url(./hev-abi-2-1731680869.jpg);
+    filter: grayscale(0%);
+    font-size: 12px;
+    text-align: justify;
+    -webkit-backdrop-clip: text;
+    background-clip: text;
+    color: transparent;
+    height: 100vh;
+}
